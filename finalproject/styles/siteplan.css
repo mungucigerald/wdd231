@@ -1,0 +1,116 @@
+:root {
+    --bg-color: #F4EFE6;
+    --ink: #3B2F2F;
+    --primary-color: #3F6B0A;
+    --accent-color: #B45309;
+    --bold-font: "Merriweather",
+        serif;
+    --reg-font: "Nunito Sans",
+        sans-serif;
+    --italics-font: "Lora",
+        serif;
+}
+
+html{
+    background: var(--bg-color);
+}
+
+header{
+    border-bottom: 5px solid var(--accent-color);
+}
+
+main{
+    margin: auto 1rem;
+    font-family: var(--reg-font);
+}
+
+.eye-brow{
+    font-family: var(--bold-font);
+    font-weight: 700;
+}
+
+h1, h2, h3{
+    font-family: var(--bold-font);
+}
+
+ol{
+    line-height: 1.5;
+}
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td{
+    padding: .5rem .2rem;
+    border-bottom: 1px solid var(--ink);
+    font-family: var(--italics-font);
+    text-align: left;
+}
+
+th{
+    border-bottom: 2px solid var(--accent-color);
+    font-family: var(--bold-font);
+}
+
+#background{
+    display: inline-block;
+    background: var(--bg-color);
+    border: 1px solid var(--ink);
+    padding: .5rem;
+    border-radius: 50%;
+    margin-right: .5rem;
+}
+#text{
+    display: inline-block;
+    background: var(--ink);
+    border: var(--ink);
+    padding: .5rem;
+    border-radius: 50%;
+    margin-right: .5rem;
+}
+#primary{
+    display: inline-block;
+    background: var(--primary-color);
+    border: var(--ink);
+    padding: .5rem;
+    border-radius: 50%;
+    margin-right: .5rem;
+}
+#accent{
+    display: inline-block;
+    background: var(--accent-color);
+    border: var(--ink);
+    padding: .5rem;
+    border-radius: 50%;
+    margin-right: .5rem;
+}
+
+#wireframes{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+}
+
+#wireframes img{
+    border: 3px solid var(--accent-color);
+    border-radius: 8px;
+    max-width: 100%;
+}
+
+figcaption{
+    font-family: var(--italics-font);
+    font-style: italic;
+}
+
+footer{
+    display: flex;
+    max-width: 100%;
+    font-family: var(--reg-font);
+    justify-content: space-between;
+    background: var(--ink);
+    color: var(--bg-color);
+    padding: .5rem 1rem;
+}

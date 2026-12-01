@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Plan | Urban Shamba</title>
+    <meta name="description" content="">
+    <meta name="author" content="Munguci R Gerald">
+    <link rel="shortcut icon" href="images/ico.png" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@1,400:1,700&family=Merriweather:wght@700..900&family=Nunito+Sans:wght@400;600&display=optional" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/siteplan.css">
+
+    <script src="scripts/getdate.js" defer></script>    
+</head>
+
+<body>
+    <header>
+        <a href="index.html" target="_blank">
+            <img src="images/main-logo.svg" alt="">
+        </a>
+    </header>
+    <main>
+        <article>
+            <p class="eye-brow">FINAL PROJECT</p>
+            <h1>Site Plan: Urban Shamba</h1>
+            <p>Urban Shamba is an information site that makes farming at home feel hands-on, rewarding and with in reach
+                with clear, low-cost, step-by-step guidance for people short on space, time and expereince.</p>
+
+            <h2>Purpose</h2>
+            <p>Farming is more approachable than most people think. Growing fresh food at home doesn't require alot of
+                land, money or years of experience.</p>
+            <p><b>FOCUS:</b> This site aims to aid <b>first timers</b> with space and no ideas on how to start, <b>busy
+                    people</b> who can spare an hour or two every week as well as <b>budget-oriented households</b>
+                looking for cheap options for food production.</p>
+
+            <h3>Pages</h3>
+            <p><b>Home:</b> Hook the visitor with an offer of quick starter options, and help them assess their own
+                backyard.</p>
+            <p><b>Grow Crops:</b> Explore the main techniques for growing food in small spaces.</p>
+            <p><b>Small Livestock & Resources:</b> Inroduction of simple livestock options and provide a list with
+                necessary resources for set-up.</p>
+
+            <h2>Scenarios</h2>
+            <ol>
+                <li>How can I know if my yard is good enough to grow food?<br>👉🏿 Provide a backyard assessment tool with
+                    results and suggestions.</li>
+                <li>What is the easiest thing I can start to grow?<br>👉🏿 Quick starter options available on the home
+                    page.</li>
+                <li>What can I grow and takes the least time to yield?<br>👉🏿 View the easy first growing crops under
+                    Growing Crops page.</li>
+                <li>What should I do if I'm away for a few days?<br>👉🏿 Watering and Mulching basics explored under
+                    Growing Crops page.</li>
+                <li>What is the cheapest way to start with livestock?<br>👉🏿 Low-cost options in most supply lists under
+                    Small Livestock & Resources page.</li>
+                <li>Should I use a raised bed or first improve the quality of my ground?<br>👉🏿 Techniques in the
+                    technique table under Growing Crops page</li>
+            </ol>
+        </article>
+        <div>
+            <h2>Color Schema</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Role</th>
+                        <th>Name</th>
+                        <th>Hex Code</th>
+                        <th>Application</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Background</td>
+                        <td>Warm Sand</td>
+                        <td><span id="background"></span>#F4EFE6</td>
+                        <td>Page & card backgrounds, text in dark areas and buttons</td>
+                    </tr>
+                    <tr>
+                        <td>Text</td>
+                        <td>Rich Soil Brown</td>
+                        <td><span id="text"></span>#3B2F2F</td>
+                        <td>Heading, paragraphs, nav text, footer background, button hover</td>
+                    </tr>
+                    <tr>
+                        <td>Primary</td>
+                        <td>Deep Leaf Green</td>
+                        <td><span id="primary"></span>#3F6B0A</td>
+                        <td>Buttons, links, active nav item, form focus</td>
+                    </tr>
+                    <tr>
+                        <td>Accent</td>
+                        <td>Ochre Clay</td>
+                        <td><span id="accent"></span>#B45309</td>
+                        <td>Card border tops, dividers, tags, highlights, large deco text</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h2>Typography</h2>
+            <table>
+                <thead>
+                    <th>Font</th>
+                    <th>Applcation</th>
+                    <th>Style/Weight</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Merriweather</td>
+                        <td>Heading(h1 to h3), card titles</td>
+                        <td>Bold</td>
+                    </tr>
+                    <tr>
+                        <td>Nunito Sans</td>
+                        <td>Body test, nav, buttons, table text, captions</td>
+                        <td>Regular, SemiBold on nav, bold for buttons</td>
+                    </tr>
+                    <tr>
+                        <td>Lora</td>
+                        <td>Special cases like taglines</td>
+                        <td>Italic</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="wrapper">
+            <h2>Wireframes</h2>
+            <div id="wireframes">
+                <figure>
+                    <img src="images/desktop-wireframe.png" alt="Desktop view wireframe" height="auto" width="auto">
+                    <figcaption>Desktop View Wireframe</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/mobile-wireframe.png" alt="Mobile view wireframe" height="auto" width="auto">
+                    <figcaption>Mobile View Wireframe</figcaption>
+                </figure>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <img src="images/logo-reversed.png" alt="logo" width="100" height="100">
+        <p>Urban Shamba Site Plan <br> &copy; <span id="current-year"></span></p>
+    </footer>
+</body>
+
+</html>
