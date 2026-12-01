@@ -42,6 +42,7 @@ header a {
     flex-direction: column;
     justify-content: center;
     text-align: center;
+    color: var(--ink);
 }
 
 #menu {
@@ -316,7 +317,7 @@ footer {
     gap: .5rem;
     justify-content: space-between;
     background-color: var(--dark-primary);
-    color: var(--primary-color);
+    color: var(--background);
 }
 
 #lastModified {
