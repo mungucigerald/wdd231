@@ -17,6 +17,7 @@ html{
 
 header{
     border-bottom: 5px solid var(--accent-color);
+    width: 100%;
 }
 
 main{
@@ -106,8 +107,9 @@ figcaption{
 }
 
 footer{
+    margin: 0;
     display: flex;
-    max-width: 100%;
+    width: 100%;
     font-family: var(--reg-font);
     justify-content: space-between;
     background: var(--ink);

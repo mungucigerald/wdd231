@@ -1,0 +1,92 @@
+/* Assesment form */
+fieldset{
+    border: 0;
+    padding: 0;
+    margin: 0 0 1.5rem;
+}
+
+legend{
+    font-family: var(--bold-font);
+    font-weight: 700;
+    padding: 0;
+    margin-bottom: .75rem;
+}
+
+label{
+    position: relative;
+    display: block;
+    margin-bottom: .5rem;
+    cursor: pointer;
+}
+
+label input{
+    position: absolute;
+    opacity: 0;
+}
+
+label span {
+    display: block;
+    border: 2px solid var(--ink);
+    border-radius: .4rem;
+    padding: .65rem 1rem;
+}
+
+label input:checked + span{
+    background: var(--primary-dark);
+    color: var(--bg-color);
+    border-color:  var(--bg-color);
+    font-weight: 700;
+}
+
+.hint {
+    font-family: var(--italics-font);
+    font-style: italic;
+    font-weight: 500;
+    font-size: .875rem;
+    margin: .25rem 0 0;
+}
+
+/* Results */
+.results{
+    margin-top: 1.5rem;
+    border: 3px solid var(--primary-color);
+    border-radius: .4rem;
+    padding: 1.25rem;
+}
+
+.results h3{
+    margin-top: 0;
+}
+
+.results ul{
+    margin-bottom: 1rem;
+}
+
+.results li {
+    border-top: 3px solid var(--accent-color);
+    padding-top: .5rem;
+    margin-top: 1rem;
+}
+
+.results li:first-child{
+    margin-top: 0;
+}
+
+.results h4{
+    margin: 0 0 .25rem;
+    font-size: 1.05rem;
+}
+
+.results a{
+    font-weight: 700;
+}
+
+/* Info Section */
+.quote {
+    font-family: var(--italics-font);
+    font-style: italic;
+    font-size: 1.25rem;
+    border-left: 4px solid var(--accent-color);
+    margin: 0 0 .25rem;
+    padding-left: 1rem;
+}
