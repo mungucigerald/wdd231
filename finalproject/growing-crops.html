@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growing Crops | Urban Shamba</title>
+    <meta name="description"
+        content="Low-cost ways to grow food in small spaces: containers, sack gardens, raised beds and improved ground, with easy first crops and the basics of soil, water and pest control.">
+    <meta name="author" content="Munguci R Gerald">
+    <link rel="shortcut icon" href="images/ico.png" type="image/x-icon">
+
+    <meta property="og:title" content="Growing Crops | Urban Shamba">
+    <meta property="og:url" content="https://mungucigerald.github.io/wdd231/finalproject/growing-crops.html">
+    <meta property="og:description"
+        content="Low-cost ways to grow food in small spaces: containers, sack gardens, raised beds and improved ground, with easy first crops and the basics of soil, water and pest control.">
+    <meta property="og:image" content="https://mungucigerald.github.io/wdd231/finalproject/images/icon.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="315">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@1,400:1,700&family=Merriweather:wght@700..900&family=Nunito+Sans:wght@400;600&display=optional"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <link rel="stylesheet" href="styles/growing-crops.css">
+
+    <script src="scripts/features.js" defer></script>
+    <script type="module" src="scripts/growing-crops.mjs"></script>
+
+</head>
+
+<body>
+    <a href="#main" class="skip">Go to content</a>
+    <header class="site-header">
+        <div class="container header-row">
+            <a href="index.html" target="_blank" class="logo">
+                <img src="images/main-logo.svg" alt="Urban Shamba, Backyard Farming">
+            </a>
+            <button class="menu-btn" aria-expanded="false" aria-controls="site-nav">&#9776</button>
+            <nav id="site-nav" class="site-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="growing-crops.html" aria-current="page">Growing Crops</a></li>
+                    <li><a href="livestock-resources.html">Small Livestock & Resources</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero hero-image hero-compact">
+            <div class="hero-wrap">
+                <img class="hero-bg" src="images/plant-seed.webp" alt="Blooming seedling" width="1600" height="900"
+                    fetchpriority="high">
+                <div class="hero-content">
+                    <div class="container">
+                        <h1>Growing Crops</h1>
+                    </div>
+                    <div class="container hero-bottom">
+                        <p class="lead">Pick a technique that fits your space your time, your budget and then start with
+                            crops that are hard to get wrong.</p>
+                        <p class="actions">
+                            <a href="#techniques" class="btn">Find a Technique</a>
+                            <a href="#basics" class="btn outline">See Basics</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="techniques" class="section">
+            <div class="container">
+                <h2>Pick Your Technique</h2>
+                <p class="intro">Filter by technique or a crop your interested in growing, then select choice for the full
+                    guide.</p>
+                <div class="finder">
+                    <div class="filters">
+                        <div class="filter-group">
+                            <h3 id="tech-label">Technique</h3>
+                            <div id="technique-filter" class="chips" role="group" aria-labelledby="tech-label"></div>
+                        </div>
+                        <div class="filter-group">
+                            <h3 id="crop-label">Crop</h3>
+                            <div id="crops-filter" class="chips" role="group" aria-labelledby="crop-label"></div>
+                        </div>
+                    </div>
+                    <div class="filter-results">
+                        <p class="filter-status"><span id="count" aria-live="polite"></span> <button type="button"
+                                id="reset" class="reset-btn btn"><img src="images/access-icons/rotate-solid-full.svg"
+                                    alt="" width="15" height="15"></button></p>
+
+                        <ul id="results" class="cards tech-list"></ul>
+                        <p class="note">Harvest times and local names are approximate and vary by climate and area</p>
+                    </div>
+                </div>
+
+        </section>
+        <dialog id="detail" aria-labelledby="detail-title">
+            <button type="button" id="close-details" class="btn outline close-btn">Close</button>
+            <div id="detail-body"></div>
+        </dialog>
+        <section id="basics" class="section section-alt">
+            <div class="container">
+                <h2>The basics</h2>
+                <p class="intro">Get these five right and almost any technique will work</p>
+                <ul class="cards">
+                    <li class="card">
+                        <h3>Soil</h3>
+                        <p>Feed the soil with compost every season. Soil should be dark, crumbly and smell earthy.</p>
+                    </li>
+                    <li class="card">
+                        <h3>Water</h3>
+                        <p>Water your crops deeply and less often, early in the morning. Mulch to keep the moisture.
+                            Punctured bottles beside plants make a cheap drip system.</p>
+                    </li>
+                    <li class="card">
+                        <h3>Feeding</h3>
+                        <p>Use compost and well decomposed manure. Fresh manure can be toxic to seedlings, consider
+                            using it when well decomposed.</p>
+                    </li>
+                    <li class="card">
+                        <h3>Pests</h3>
+                        <p>Check plants weekly, pick off caterpillars by hand and wash off any aphids with water.
+                            Consult with local agricultural officer about problematic pests.</p>
+                    </li>
+                    <li class="card">
+                        <h3>Rain & Seasons</h3>
+                        <p>Plant at the start of rains. Collect rain water with gutters into drums/tanks. In the dry
+                            season, mulch, shade young plants and water regularly.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="section more-info">
+            <div class="container narrow">
+                <h2>Where Next?</h2>
+                <p>Not sure which technique fits your yard? <a class="linked" href="index.html">Take the backyard assessment</a>. Ready
+                    for animals? <a class="linked" href="livestock-resources.html">See small livestock and the starter supply list</a>.
+                </p>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <div class="footer-logo">
+                <img src="images/logo-reversed.png" alt="logo" width="100" height="100">
+                <p class="footer-name">&copy; <span id="current-year"></span> <br>Urban Shamba. Backyard farming for
+                    small spaces.</p>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="growing-crops.html">Growing Crops</a></li>
+                <li><a href="livestock-resources.html">Small Livestock & Resources</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Small Livestock & Resources | Urban Shamba</title>
+    <meta name="description"
+        content="Simple small livestock for backyards: chickens ducks rabbits and goats, plus a printable starter suppply list.">
+    <meta name="author" content="Munguci R Gerald">
+    <link rel="shortcut icon" href="images/ico.png" type="image/x-icon">
+
+    <meta property="og:title" content="Small Livestock & Resources | Urban Shamba">
+    <meta property="og:url" content="https://mungucigerald.github.io/wdd231/finalproject/livestock-resources.html">
+    <meta property="og:description"
+        content="Simple small livestock for backyards: chickens ducks rabbits and goats, plus a printable starter supply list.">
+    <meta property="og:image" content="https://mungucigerald.github.io/wdd231/finalproject/images/icon.png">
+    <meta property="og:image:width" content="600">
+    <meta property="og:image:height" content="315">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@1,400:1,700&family=Merriweather:wght@700..900&family=Nunito+Sans:wght@400;600&display=optional"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <link rel="stylesheet" href="styles/livestock-resources.css">
+
+    <script src="scripts/features.js" defer></script>
+    <script type="module" src="scripts/livestock.mjs"></script>
+
+</head>
+<body>
+    <a href="#main" class="skip">Go to content</a>
+    <header class="site-header">
+        <div class="container header-row">
+            <a href="index.html" target="_blank" class="logo">
+                <img src="images/main-logo.svg" alt="Urban Shamba, Backyard Farming">
+            </a>
+            <button class="menu-btn" aria-expanded="false" aria-controls="site-nav">&#9776</button>
+            <nav id="site-nav" class="site-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="growing-crops.html">Growing Crops</a></li>
+                    <li><a href="livestock-resources.html" aria-current="page">Small Livestock & Resources</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero hero-image hero-compact">
+            <div class="hero-wrap">
+                <img class="hero-bg" src="images/chicken-close.webp" alt="Blooming seedling" width="1600" height="900"
+                    fetchpriority="high">
+                <div class="hero-content">
+                    <div class="container">
+                        <h1>Small Livestock & Resources</h1>
+                    </div>
+                    <div class="container hero-bottom">
+                        <p class="lead">A few animals can turn sraps into food and rich manure for your garden. Start small and plan the cost before you stock up.</p>
+                        <p class="actions">
+                            <a href="#animals" class="btn">Choose Animal</a>
+                            <a href="#supplies" class="btn outline">Supply list</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="animals" class="section section-alt">
+            <div class="container">
+                <h2>Choose an animal</h2>
+                <p class="intro">Start with chickens ducks or rabbits. Goats are a step up and require more space, time and money</p>
+                <div class="filters">
+                    <h3 id="goal-label">What do you want from them?</h3>
+                    <div id="goal-filters" class="chips" role="group" aria-labelledby="goal-label"></div>
+                </div>
+                <p class="filter-status" id="count" aria-live="polite"></p>
+                <ul id="animal-results" class="cards"></ul>
+            </div>
+        </section>
+        <dialog id="detail" aria-labelledby="detail-title">
+            <button type="button" id="close-detail" class="btn outline close-btn">Close</button>
+            <div id="detail-body"></div>
+        </dialog>
+        <section id="supplies" class="section">
+            <div class="container">
+                <h2>Starter supply list</h2>
+                <p class="print-mode">Urban Shamba starter supply list. Estimated prices in UGX.</p>
+                <p class="intro">Select what you need and adjust any known prices in your local market. Save your selection.</p>
+                <div class="list-actions no-print">
+                    <button type="button" id="print-list" class="btn">Print list</button>
+                    <button type="button" id="reset-price" class="btn outline">Reset prices</button>
+                </div>
+                <div id="kits"></div>
+                <p class="grand">Your total: <strong id="total" aria-live="polite"></strong></p>
+            </div>
+        </section>
+        <section id="faq" class="section section-alt">
+            <div class="container narrow">
+                <h2>Common questions</h2>
+                <details><summary>Will the smell bother my neighbours?</summary><p>Ensure to clean the housing often and compost the manure. Keep animals away from any shared walls and always talk to your neighbours first.</p></details>
+                <details><summary>How many eggs can I expect?</summary><p>This depends on the breed and feed. Local hens lay fewer eggs than improved laying breeds and laying is slow in poor feeding and stress. Start with a few hens and keep a simple record.</p></details>
+                <details><summary>How can I protect them from predators and theft?</summary><p>Close the coop at night with a secure lock, bury the wire mesh at the base and avoid gaps. Keep animals in the sight of the house if possible.</p></details>
+                <details><summary>What do I do when I travel?</summary><p>Arrange with a trusted neighbour or relative to feed and water them in your absence and also leave written instructions.</p></details>
+                <details><summary>How much will it cost?</summary><p>Use the <a href="#supplies" class="faq-link">supply list</a> above. Housing is the biggest cost but with reclaimed materials it can reduce a lot</p></details>
+            </div>
+        </section>
+        <section id="next" class="section">
+            <div class="container narrow">
+                <h2>Back to the garden</h2>
+                <p>Animal manure feeds your compost, compost feeds the soil, the soil feeds your crops. Let it rot first because fresh manure can burn the plants. <a class="linked" href="growing-crops.html">See how to grow crops</a>.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <div class="footer-logo">
+                <img src="images/logo-reversed.png" alt="logo" width="100" height="100">
+                <p class="footer-name">&copy; <span id="current-year"></span> <br>Urban Shamba. Backyard farming for
+                    small spaces.</p>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="growing-crops.html">Growing Crops</a></li>
+                <li><a href="livestock-resources.html">Small Livestock & Resources</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

@@ -9,17 +9,17 @@ const advice = {
     },
     shade: {
         title: 'Leafy greens and herbs in containers',
-        text: 'With little direct sun, grow kale, spinach, amaranth and other herbs, keep containers where they can ge the most light.',
+        text: 'With little direct sun, grow kale, spinach, amaranth and other herbs, keep containers where they can get the most light.',
         link: 'growing-crops#containers'
     },
     part: {
         title: 'Leafy greens, herbs and spring onions',
-        text: 'Part sun exposure suits leafy greens like kale, spinach among othersa. Save the sunniest spot for tomatoes and beans.',
+        text: 'Part sun exposure suits leafy greens like kale, spinach among others. Save the sunniest spot for tomatoes and beans.',
         link: 'growing-crops#containers'
     },
     raised: {
         title: 'A raised bed',
-        text: 'Hard or poorly draining soil does beter in a raised bed filled with soil and compost, and full sun exposure gives you a wide variety for choice of crops.',
+        text: 'Hard or poorly draining soil does better in a raised bed filled with soil and compost, and full sun exposure gives you a wide variety for choice of crops.',
         link: 'growing-crops#raised-beds'
     },
     ground: {
@@ -29,12 +29,12 @@ const advice = {
     },
     tomato: {
         title: 'Bucket tomatoes and beans',
-        text: 'Full sun is ideal for fruiting crops. Grow then in relatively large containers with a stake or trellis.',
+        text: 'Full sun is ideal for fruiting crops. Grow them in relatively large containers with a stake or trellis.',
         link: 'growing-crops#containers'
     },
     quick: {
         title: 'Herb pots and sack gardens',
-        text: 'With less then an hour a week, start with small, quick crops that need little attention.',
+        text: 'With less than an hour a week, start with small, quick crops that need little attention.',
         link: 'growing-crops#containers'
     }
 }
@@ -61,14 +61,14 @@ form.addEventListener('submit', (e) => {
     }
     if (a.sun === 'full')
         picks.push(advice.tomato);
-    if (a.time === 'low')
+    if (a.time === 'less')
         picks.push(advice.quick);
 
     const notes = [];
     if (a.soil === 'sandy')
-        notes.push('Sandy soil dries out fast, so mix in planty of compost and mulch the surface.');
+        notes.push('Sandy soil dries out fast, so mix in planter of compost and mulch the surface.');
     if (a.soil === 'clay')
-        notes.push('Clay holds water and compcts. Add compost and avoild walking on prepared beds');
+        notes.push('Clay holds water and compacts. Add compost and avoid walking on prepared beds');
     if (a.drain === 'poor')
         notes.push('Poor drainage means raised beds and containers can provide the best results');
 

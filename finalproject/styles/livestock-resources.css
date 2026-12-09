@@ -1,0 +1,296 @@
+[id] {
+    scroll-margin-top: 1rem;
+}
+
+.print-mode {
+    display: none;
+}
+
+.small {
+    font-size: .9rem;
+}
+
+.glance {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.checklist {
+    padding-left: 1.25rem;
+    list-style: disc;
+}
+
+.checklist li {
+    margin-bottom: .4rem;
+}
+
+.callout {
+    border: 3px solid var(--accent-color);
+    border-radius: .5rem;
+    padding: 1rem 1.25rem;
+    background: var(--bg-color);
+}
+
+.callout h2,
+.callout h3 {
+    margin-top: 0;
+}
+
+.tag-step {
+    background: var(--ink);
+}
+
+/* Filters */
+.filters {
+    margin-bottom: 1rem;
+}
+
+.filters h3 {
+    font-size: 1rem;
+    margin-bottom: .5rem;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.chip {
+    font: 600 .95rem var(--reg-font);
+    color: var(--ink);
+    background: var(--bg-color);
+    border: 2px solid var(--ink);
+    border-radius: 2rem;
+    padding: .45rem .95rem;
+    cursor: pointer;
+}
+
+.chip:hover {
+    border-color: var(--primary-color);
+}
+
+.chip[aria-pressed="true"] {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    color: var(--bg-color);
+}
+
+.chip[aria-pressed="true"]::before {
+    content: "\2713\00a0";
+}
+
+.filter-status {
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+#animals{display: flex;}
+
+.cards .card {
+    display: flex;
+    flex-direction: column;
+    padding: 0 .75rem;
+}
+
+.cards .card .btn {
+    margin-top: auto;
+    align-self: flex;
+}
+
+/* Details */
+dialog {
+    width: min(100% - 1rem, 42rem);
+    max-height: 90vh;
+    padding: 1.25rem;
+    border: 3px solid var(--accent-color);
+    border-radius: .5rem;
+    background: var(--bg-color);
+    color: var(--ink);
+    overflow-y: auto;
+}
+
+dialog::backdrop {
+    background: rgba(59, 47, 47. .85);
+}
+
+.close-btn{
+    position: sticky;
+    top: 0;
+    float: right;
+    margin: 0 0 .5rem .5rem;
+    padding: .4rem .9rem;
+}
+
+dialog h3{
+    margin-top: 1.25rem;
+    font-style: 1.15rem;
+}
+
+/* Supplies */
+.list-actions{
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-bottom: 1.5rem;
+}
+
+.kit{
+    margin-bottom: 2rem;
+}
+
+.table-wrap{
+    overflow-x: auto;
+    border: 1px solid var(--ink);
+    border-radius: .4rem;
+}
+
+table{
+    width: 100%;
+    min-width: 38rem;
+    border-collapse: collapse;
+    background: var(--bg-color);
+}
+
+th, td{
+    text-align: left;
+    padding: .6rem .8rem;
+    border-bottom: 1px solid var(--accent-color);
+}
+
+thead th{
+    background: var(--ink);
+    color: var(--bg-color);
+    border-bottom: 0;
+}
+
+tbody th small{
+    display: block;
+    font-weight: 400;
+    font-size: .85rem;
+}
+
+tbody tr:last-child th, 
+tbody tr:last-child td{border-bottom: 0;} 
+
+tr.off{
+    opacity: .55;
+}
+
+input[type="number"]{
+    width: 6rem;
+    font: inherit;
+    color: var(--ink);
+    background: var(--bg-color);
+    border: 2px solid var(--ink);
+    border-radius: .3rem;
+    padding: .35rem .5rem;
+}
+
+input.qty{
+    width: 4.5rem;
+}
+
+input[type="checkbox"]{
+    width: 1.25rem;
+    height: 1.25rem;
+    accent-color: var(--primary-color);
+}
+
+.line{
+    white-space: nowrap;
+}
+
+.subtotal{
+    margin: .75rem 0 0;
+    text-align: right;
+}
+
+.grand{
+    font-size: 1.25rem;
+    text-align: right;
+    border-top: 3px solid var(--accent-color);
+    padding-top: 1rem;
+}
+
+/* FAQ */
+details{
+    border: 2px solid var(--ink);
+    border-radius: .4rem;
+    margin-bottom: .75rem;
+}
+
+summary{
+    cursor: pointer;
+    padding: .75rem 1rem;
+    font-weight: 700;
+}
+
+details[open] summary{
+    border-bottom: 2px solid var(--accent-color);
+    margin-bottom: .75rem;
+}
+
+details p {
+    margin: 0;
+    padding: 1rem;
+}
+
+/* Supply list print mode */
+@media print {
+
+    .site-header,
+    .site-footer,
+    .hero,
+    .skip,
+    #animals,
+    #faq,
+    #next,
+    dialog,
+    .no-print {
+        display: none !important;
+    }
+
+    body {
+        background: #fff;
+        color: #000;
+    }
+
+    .print-mode {
+        display: block;
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+
+    tr.off {
+        display: none;
+    }
+
+    .table-wrap {
+        overflow: visible;
+        border: 0;
+    }
+
+    table {
+        min-width: 0;
+    }
+
+    thead th {
+        background: #fff;
+        color: #000;
+        border-bottom: 2px solid #000;
+    }
+
+    input {
+        border: 0;
+        background: none;
+        width: auto;
+        padding: 0;
+        appearance: none;
+    }
+
+    input[type="checkbox"] {
+        display: none;
+    }
+}
