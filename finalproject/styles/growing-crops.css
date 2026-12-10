@@ -196,11 +196,7 @@ tr.picked th, tr.picked td{
     color: var(--bg-color);
 }
 
-.section-alt{
-    display: flex;
-    text-align: center;
-}
-
+#basics{text-align: center;}
 
 @media(min-width: 48em) {
     .chips {

@@ -133,14 +133,14 @@
         }
 
         /* Assess layout */
-        .section-alt {
+        #assess {
             display: grid;
             grid-template-columns: 1fr minmax(0, 44rem) 1fr;
             gap: 1rem;
             padding: 0;
         }
 
-        .narrow {
+        #assess .narrow {
             padding: 5rem 0 1.5rem 0;
         }
 
