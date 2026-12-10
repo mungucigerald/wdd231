@@ -96,7 +96,7 @@
 
 .cards .card .btn {
     margin-top: auto;
-    align-self: flex;
+    align-self: stretch;
 }
 
 /* Details */
@@ -112,7 +112,7 @@ dialog {
 }
 
 dialog::backdrop {
-    background: rgba(59, 47, 47. .85);
+    background: rgba(59, 47, 47, .85);
 }
 
 .close-btn{
@@ -125,7 +125,7 @@ dialog::backdrop {
 
 dialog h3{
     margin-top: 1.25rem;
-    font-style: 1.15rem;
+    font-style: oblique;
 }
 
 /* Supplies */

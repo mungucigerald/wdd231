@@ -28,7 +28,7 @@
     <link rel="stylesheet" href="styles/home.css">
 
     <script src="scripts/features.js" defer></script>
-    <script src="scripts/assessment.js" defer></script>
+    <script type="module" src="scripts/home.mjs"></script>
 </head>
 
 <body>
@@ -39,7 +39,7 @@
             <a href="index.html" target="_blank" class="logo">
                 <img src="images/main-logo.svg" alt="Urban Shamba, Backyard Farming">
             </a>
-            <button class="menu-btn" aria-expanded="false" aria-controls="site-nav">&#9776</button>
+            <button class="menu-btn" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
             <nav id="site-nav" class="site-nav">
                 <ul>
                     <li><a href="index.html" aria-current="page">Home</a></li>
@@ -85,7 +85,7 @@
                             <h3>Herb pots</h3>
                             <p class="tag">Ultra low cost</p>
                             <p>A few pots with soil and sun exposure. Only 10 minutes per week.</p>
-                            <a href="growing-crops.html#containers">Plant in containers</a>
+                            <button type="button" class="card-btn btn" data-open="herb-pots">Plant in a container.</button>
                         </div>
                     </li>
                     <li class="card">
@@ -97,7 +97,7 @@
                             <p class="tag">Ultra low cost</p>
                             <p>A recycled sack with soil for kale, onions and spinach in small space. About 15 minutes a
                                 week.</p>
-                            <a href="growing-crops.html#sack-gardens">Build a sack garden</a>
+                            <button type="button" class="card-btn btn" data-open="sack-garden">Build a sack garden.</button>
                         </div>
                     </li>
                     <li class="card">
@@ -107,7 +107,7 @@
                             <h3>Bucket tomatoes</h3>
                             <p class="tag">Low cost</p>
                             <p>Two or three buckets or basins in a sunny spot. Only 30 minutes a week.</p>
-                            <a href="growing-crops.html#containers">Plant in containers</a>
+                            <button type="button" class="card-btn btn" data-open="bucket-tomatoes">Plant in buckets.</button>
                         </div>
                     </li>
                     <li class="card">
@@ -117,7 +117,7 @@
                             <h3>Raised bed</h3>
                             <p class="tag">Medium cost</p>
                             <p>Best for hard and poorly drained soil. Framed with timber Only 10 minutes per week.</p>
-                            <a href="growing-crops.html#raised-beds">Build a raised bed</a>
+                            <button type="button" class="card-btn btn" data-open="raised-bed">Build a raised bed.</button>
                         </div>
                     </li>
                     <li class="card">
@@ -127,7 +127,7 @@
                             <h3>Compost bin</h3>
                             <p class="tag">Ultra low cost</p>
                             <p>Turn kitchen scraps into free plant food. About 20 minutes a week.</p>
-                            <a href="growing-crops.html#basics">Learn the basics</a>
+                            <button type="button" class="card-btn btn" data-open="compost-bin">Learn the basics</button>
                         </div>
                     </li>
                     <li class="card">
@@ -137,7 +137,7 @@
                             <h3>Backyard chickens</h3>
                             <p class="tag">Medium cost</p>
                             <p>Fresh eggs and garden manure. About 15 minutes a day.</p>
-                            <a href="growing-crops.html#chickens">Start with chickens</a>
+                            <button type="button" class="card-btn btn" data-open="backyard-chickens">Start with chickens</button>
                         </div>
                     </li>
                 </ul>
@@ -207,6 +207,10 @@
                     you can adapt it to your own home.</p>
             </div>
         </section>
+        <dialog id="detail" aria-labelledby="detail-title">
+            <button id="close-detail" class="btn outline close-btn" type="button">Close</button>
+            <div id="detail-body"></div>
+        </dialog>
     </main>
     <footer class="site-footer">
         <div class="container footer-row">

@@ -1,3 +1,41 @@
+const dialog = document.querySelector('#detail');
+const body = document.querySelector('#detail-body')
+let starters = [];
+
+async function loadData() {
+    try {
+        const response = await fetch('data/starters-data.json');
+        const data = await response.json();
+        starters = data.starters;
+    } catch (error) {
+        console.error(error);
+        body.innerHTML = '<p>Sorry, details could not be loaded. Please refresh the page.</p>';
+    }
+}
+
+loadData();
+
+document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-open]');
+    if (!b) return;
+    const s = starters.find((x) => x.id === b.dataset.open);
+    body.innerHTML = s ? `
+    <h2 id="detail-title">${s.name}</h2>
+    <h3>What you'll need</h3>
+    <ul class="checklist">${s.needs.map((n) => `<li>${n}</li>`).join('')}</ul>
+    <h3>Steps</h3>
+    <ol class="checklist">${s.steps.map((p) => `<li>${p}</li>`).join('')}</ol>
+    <p><a class="linked" href="${s.link}">Read guide</a></p>`
+        : `<h2 id="detail-title">Unavailable</h2>
+        <p>Sorry, we could not load this information.</p>`;
+    dialog.showModal();
+});
+
+document.querySelector('#close-detail').addEventListener('click', () => {
+    dialog.close();
+})
+dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close() });
+
 const form = document.querySelector('#assess-form');
 const results = document.querySelector('#results');
 

@@ -1,0 +1,121 @@
+{
+    "starters": [
+        {
+            "id": "herb-pots",
+            "name": "Herb pots",
+            "needs": [
+                "3 to 5 pots, tins or reused containers",
+                "Potting soil mixed with some compost",
+                "Herb seedlings or seeds, such as basil, mint, coriander or spring onions",
+                "A spot with sun for most of the day"
+            ],
+            "steps": [
+                "Punch drainage holes in the base of each container.",
+                "Fill with soil and compost, leaving about 2cm below the rim.",
+                "Plant the seedlings or sow the seeds and water gently.",
+                "Place the pots where they get the most sun and water when the top of the soil feels dry.",
+                "Harvest a few leaves at a time so the plant keeps growing."
+            ],
+            "link": "growing-crops.html#containers"
+        },
+        {
+            "id": "sack-garden",
+            "name": "Sack garden",
+            "needs": [
+                "A strong recycled sack",
+                "Soil mixed with compost or well decomposed manure",
+                "Small stones or gravel for the centre drainage column",
+                "Seedlings of kale, spinach or onions",
+                "A sunny spot on a flat surface"
+            ],
+            "steps": [
+                "Make a column of stones or a tube of wire mesh in the middle of the sack and fill it with gravel.",
+                "Fill around the column with soil and compost, packing it down as you go.",
+                "Cut small slits in the sides of the sack and plant a seedling in each one.",
+                "Plant more seedlings on top of the sack.",
+                "Pour water into the centre column so the moisture reaches the roots all the way down.",
+                "Pick the outer leaves and leave the centre to keep growing."
+            ],
+            "link": "growing-crops.html#sack-gardens"
+        },
+        {
+            "id": "bucket-tomatoes",
+            "name": "Bucket tomatoes",
+            "needs": [
+                "2 or 3 buckets or basins, each holding at least 15 litres",
+                "Soil mixed with compost",
+                "Tomato seedlings",
+                "Stakes or a string trellis for support",
+                "A spot with 6 or more hours of direct sun"
+            ],
+            "steps": [
+                "Make drainage holes in the bottom of each bucket.",
+                "Fill with soil and compost and plant one seedling per bucket, burying part of the stem.",
+                "Push in a stake and tie the plant loosely as it grows.",
+                "Water deeply and regularly. Uneven watering can cause fruit to split or rot at the base.",
+                "Mulch the soil surface to hold moisture.",
+                "Remove the lowest leaves if they touch the soil and check weekly for pests."
+            ],
+            "link": "growing-crops.html#containers"
+        },
+        {
+            "id": "raised-bed",
+            "name": "Raised bed",
+            "needs": [
+                "Timber boards, bricks or other framing material",
+                "Soil and compost to fill the bed",
+                "Seeds or seedlings",
+                "Basic tools: a spade, a hoe and a watering can",
+                "A sunny, level spot"
+            ],
+            "steps": [
+                "Mark out a bed about 1.2m wide so you can reach the middle from both sides without stepping on it.",
+                "Loosen the ground underneath with a fork to help drainage.",
+                "Build the frame, about 20 to 30cm high.",
+                "Fill with a mix of topsoil and compost.",
+                "Plant, water well and mulch the surface.",
+                "Add compost each season to keep the soil rich."
+            ],
+            "link": "growing-crops.html#raised-beds"
+        },
+        {
+            "id": "compost-bin",
+            "name": "Compost bin",
+            "needs": [
+                "A bin, drum, pit or a corner enclosed with boards or wire",
+                "Kitchen scraps and garden waste",
+                "Dry material such as leaves, straw or cardboard",
+                "A fork or stick for turning"
+            ],
+            "steps": [
+                "Choose a shaded, well drained spot close to the garden.",
+                "Start with a layer of coarse dry material for airflow.",
+                "Add layers of kitchen scraps and dry material. Keep roughly two parts dry to one part fresh scraps.",
+                "Keep it damp like a wrung-out sponge and cover it to keep out heavy rain.",
+                "Turn the pile every week or two.",
+                "When it is dark, crumbly and smells earthy, it is ready to use. This usually takes a few months."
+            ],
+            "link": "growing-crops.html#basics"
+        },
+        {
+            "id": "backyard-chickens",
+            "name": "Backyard chickens",
+            "needs": [
+                "A secure, ventilated coop with perches and nesting boxes",
+                "A fenced run or safe area to roam",
+                "Feeders and clean drinking water containers",
+                "Chicks or hens from a trusted local source",
+                "Feed and a plan for who looks after them when you travel"
+            ],
+            "steps": [
+                "Check your local rules and talk to your neighbours before you begin.",
+                "Build or prepare the coop with a lockable door and wire mesh buried or fixed at the base.",
+                "Start with a few birds. You can always add more later.",
+                "Give fresh water every day and feed morning and evening.",
+                "Collect eggs daily and clean the coop often.",
+                "Compost the manure for several weeks before it goes on the garden."
+            ],
+            "link": "livestock-resources.html#chickens"
+        }
+    ]
+}

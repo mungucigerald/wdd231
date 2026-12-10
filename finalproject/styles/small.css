@@ -349,7 +349,7 @@ ul {
 }
 
 .card a{
-    justify-content: baseline;
+    justify-content: end;
     margin-top: auto;
     font-weight: 600;
 }
