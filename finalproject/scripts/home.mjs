@@ -1,13 +1,21 @@
+import { initFeatures } from './features.mjs';
+initFeatures();
+
 const dialog = document.querySelector('#detail');
 const body = document.querySelector('#detail-body')
 let starters = [];
 
+// data loaded asynchronously so await 
 async function loadData() {
     try {
+        // Use fetch API to request file 
         const response = await fetch('data/starters-data.json');
+        // Response parsed as JSON
         const data = await response.json();
+        // parsed response stores in an array
         starters = data.starters;
     } catch (error) {
+        // Fallback incase of error
         console.error(error);
         body.innerHTML = '<p>Sorry, details could not be loaded. Please refresh the page.</p>';
     }
@@ -16,8 +24,10 @@ async function loadData() {
 loadData();
 
 document.addEventListener('click', (e) => {
+    // Each card button has a data attribute matching an id in the data 
     const b = e.target.closest('[data-open]');
     if (!b) return;
+    // with a click, find the matching entry and use it to build the content
     const s = starters.find((x) => x.id === b.dataset.open);
     body.innerHTML = s ? `
     <h2 id="detail-title">${s.name}</h2>
@@ -38,6 +48,9 @@ dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(
 
 const form = document.querySelector('#assess-form');
 const results = document.querySelector('#results');
+
+const STORE_KEY = 'urban-shamba-assessment';
+const FIELDS = ['sun', 'soil', 'drain', 'space', 'time'];
 
 const advice = {
     small: {
@@ -75,6 +88,21 @@ const advice = {
         text: 'With less than an hour a week, start with small, quick crops that need little attention.',
         link: 'growing-crops#containers'
     }
+};
+
+function writeSaved(answers) {
+    try {
+        localStorage.setItem(STORE_KEY, JSON.stringify({ answers, date: new Date().toISOString() }));
+        return true;
+    } catch {
+        return false;
+    }
+}
+
+function clearSaved() {
+    try {
+        localStorage.removeItem(STORE_KEY);
+    } catch { }
 }
 
 form.addEventListener('submit', (e) => {
@@ -86,6 +114,7 @@ form.addEventListener('submit', (e) => {
         <p>Please answer all five questions to view assessment results.</p>`
         return;
     }
+    writeSaved(a);
 
     const picks = [];
     if (a.space === 'small')
@@ -110,6 +139,8 @@ form.addEventListener('submit', (e) => {
     if (a.drain === 'poor')
         notes.push('Poor drainage means raised beds and containers can provide the best results');
 
+    const date = new Date().toLocaleDateString();
+    const time = new Date().toLocaleTimeString();
     results.innerHTML =
         '<h3>Where to start</h3><ul>' +
         picks.slice(0, 3).map((p) => `<li> 
@@ -117,7 +148,16 @@ form.addEventListener('submit', (e) => {
     <p>${p.text}</p>
     <a href="${p.link}">Read the guide</a></li>`).join('') + '</ul>'
         + notes.map((n) => `<p>${n} </p>`).join('') +
-        '<p>Want animals too? <a href = "livestock-resources.html" > See small livestock and the starter supply list</a ></p >';
+        '<p>Want animals too? <a href = "livestock-resources.html" > See small livestock and the starter supply list</a ></p>' +
+        `<p class="hint saved-note">Results saved on this device at ${time} on ${date}</p>
+        <button type="button" id="clear-save" class="link-btn btn">Clear saved results</button>`;
+    
+    document.querySelector('#clear-save').addEventListener('click', () => {
+        clearSaved();
+        document.querySelector('.saved-note').remove();
+        document.querySelector('#clear-save').textContent = '👍';
+    });
+
     results.scrollIntoView(
         { behavior: 'smooth', block: 'nearest' });
 });

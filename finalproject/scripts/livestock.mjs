@@ -1,3 +1,6 @@
+import { initFeatures } from './features.mjs';
+initFeatures();
+
 // Data is loaded asynchronously from data/livestock-data.json
 let GOALS = [];
 let ANIMALS = [];

@@ -110,7 +110,6 @@
 
     /* Footer */
     .footer-row {
-        grid-template-columns: 1fr auto;
         justify-content: space-between;
         align-self: start;
         font-size: 1rem;
@@ -151,7 +150,7 @@
         }
 
         .collage-left {
-            background-image: url("../images/colage-left.webp");
+            background-image: url("../images/collage-left.webp");
             background-position: center top;
             border-right: 5px solid var(--accent-color);
         }

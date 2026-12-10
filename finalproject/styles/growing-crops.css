@@ -85,7 +85,7 @@
 .tech-card {
     display: flex;
     flex-direction: column;
-    padding: 0 1rem 0 1rem;
+    padding: 0 1rem 0;
 }
 
 .tech-card button {
@@ -171,7 +171,7 @@ table{
     width: 100%;
     min-width: 30rem;
     border-collapse: collapse;
-    border-radius: var(--bg-color);
+    border-radius: .4rem;
 }
 
 th, td {
@@ -187,7 +187,7 @@ thead th {
     border-bottom: 0;
 }
 
-tbody tr:last-child th, tbody tr:last-child{
+tbody tr:last-child th, tbody tr:last-child td{
     border-bottom: 0;
 }
 

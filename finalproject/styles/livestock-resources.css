@@ -249,7 +249,7 @@ details p {
     #next,
     dialog,
     .no-print {
-        display: none !important;
+        display: none ;
     }
 
     body {

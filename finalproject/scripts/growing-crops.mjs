@@ -1,3 +1,6 @@
+import { initFeatures } from './features.mjs';
+initFeatures();
+
 // Data is loaded asynchronously from data/crops-data.json
 let CROPS = [];
 let TECHNIQUES = [];
